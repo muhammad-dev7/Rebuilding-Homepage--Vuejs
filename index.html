@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/queries.css">
+  <title>Vue.js - The progressive JavaScript Framework | Vue.js</title>
+</head>
+<body class="open-nav">
+  <header class="main-header">
+    <nav class="container navbar">
+      <div class="navbar--logo-side">
+        <a class="navbar--logo" href="#">
+          <svg class="logo" viewBox="0 0 128 128" width="24" height="24">
+            <path fill="#42b883" d="M78.8,10L64,35.4L49.2,10H0l64,110l64-110C128,10,78.8,10,78.8,10z"></path>
+            <path fill="#35495e" d="M78.8,10L64,35.4L49.2,10H25.6L64,76l38.4-66H78.8z"></path>
+          </svg>
+          Vue.js
+        </a>
+        <button class="navbar--search">Search</button>
+      </div>
+      <div class="navbar--links-side">
+        <ul class="navbar--links">
+          <li class="navbar--item navbar--dropdown open">
+            <button class="navbar--main-link navbar--link-dropdown">Docs</button>
+            <div class="navbar--submenu-wrapper">
+              <ul class="navbar--submenu">
+                <li><a class="navbar--link" href="#">Guide</a></li>
+                <li><a class="navbar--link" href="#">Tutorial</a></li>
+                <li><a class="navbar--link" href="#">Examples</a></li>
+                <li><a class="navbar--link" href="#">Quick Start</a></li>
+                <li><a class="navbar--link" href="#">Glossary</a></li>
+                <li><a class="navbar--link" href="#">Error Reference</a></li>
+                <li><a class="navbar--link ne-arrow" href="#">Vue 2 Docs</a></li>
+                <li><a class="navbar--link ne-arrow" href="#">Migration from Vue 2</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="navbar--item">
+            <a class="navbar--main-link navbar--link" href="#">API</a>
+          </li>
+          <li class="navbar--item">
+            <a class="navbar--main-link navbar--link" href="#">Playground</a>
+          </li>
+          <li class="navbar--item navbar--dropdown open">
+            <button class="navbar--main-link navbar--link-dropdown">Ecosystem</button>
+            <div class="navbar--submenu-wrapper">
+              <ul class="navbar--submenu ecosystem">
+                <li>
+                <ul class="navbar--submenu--section">
+                  <li><span class="navbar--submenu-title">Resources</span></li>
+                  <li><a class="navbar--link" href="#">Partners</a></li>
+                  <li><a class="navbar--link" href="#">Themes</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">UI Components</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Plugins collection</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Certification</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Jobs</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">T-Shirt Shop</a></li>
+                </ul>
+                </li>
+                <li>
+                <ul class="navbar--submenu--section">
+                  <li><span class="navbar--submenu-title">Official Libraries</span></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Vue Router</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Pinia</a></li>
+                  <li><a class="navbar--link" href="#">Tooling Guide</a></li>
+                </ul>
+                </li>
+                <li>
+                <ul class="navbar--submenu--section">
+                  <li><span class="navbar--submenu-title">Video Courses</span></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Vue Mastery</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Vue School</a></li>
+                </ul>
+                </li>
+                <li>
+                <ul class="navbar--submenu--section">
+                  <li><span class="navbar--submenu-title">Help</span></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Discord Chat</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">GitHub Discussions</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">DEV Community</a></li>
+                </ul>
+                </li>
+                <li>
+                <ul class="navbar--submenu--section">
+                  <li><span class="navbar--submenu-title">News</span></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Blog</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Twitter</a></li>
+                  <li><a class="navbar--link ne-arrow" href="#">Events</a></li>
+                  <li><a class="navbar--link" href="#">Newsletters</a></li>
+                </ul>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="navbar--item navbar--dropdown open">
+            <button class="navbar--main-link navbar--link-dropdown">About</button>
+            <div class="navbar--submenu-wrapper">
+              <ul class="navbar--submenu">
+                <li><a class="navbar--link" href="#">FAQ</a></li>
+                <li><a class="navbar--link" href="#">Team</a></li>
+                <li><a class="navbar--link" href="#">Releases</a></li>
+                <li><a class="navbar--link" href="#">Community Guide</a></li>
+                <li><a class="navbar--link" href="#">Code of Conduct</a></li>
+                <li><a class="navbar--link" href="#">Privacy Policy</a></li>
+                <li><a class="navbar--link ne-arrow" href="#">The documentary</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="navbar--item">
+            <a class="navbar--main-link navbar--link" href="#">Sponsor</a>
+          </li>
+          <li class="navbar--item">
+            <a class="navbar--main-link navbar--link" href="#">Partners</a>
+          </li>
+        </ul>
+        <div class="navbar--dropdown">
+          <button class="navbar--translate-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >
+              <path d="M0 0h24v24H0z" fill="none"></path>
+              <path d=" M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path>
+            </svg>
+          </button>
+          <div class="navbar--submenu-wrapper navbar--submenu-wrapper-translate">
+              <ul class="navbar--submenu submenu--translate">
+                <li>
+                <ul class="navbar--submenu--section translate">
+                <li class="navbar--link"><a class="ne-arrow" href="#">简体中文</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">日本語</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Українська</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Français</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">한국어 </a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Português</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">বাংলা</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Italiano</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">فارسی</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Русский</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Čeština</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">繁體中文</a></li>
+                <li class="navbar--link"><a class="ne-arrow" href="#">Polski</a></li>
+                </ul>
+                </li>
+                <li class="translate-help"><a class='navbar--link' href="#">Help Us Translate!</a></li>
+              </ul>
+            </div>
+        </div>
+        <div class="navbar--extra-wrapper">
+          <div class="navbar--extra">
+          <div class="navbar--display-toggle">
+            <button class="navbar--display-toggle-btn dark">
+              <div class="navbar--display-btn">
+              <svg class="sun" fill="#000" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12,18c-3.3,0-6-2.7-6-6s2.7-6,6-6s6,2.7,6,6S15.3,18,12,18zM12,8c-2.2,0-4,1.8-4,4c0,2.2,1.8,4,4,4c2.2,0,4-1.8,4-4C16,9.8,14.2,8,12,8z"></path>
+                <path d="M12,4c-0.6,0-1-0.4-1-1V1c0-0.6,0.4-1,1-1s1,0.4,1,1v2C13,3.6,12.6,4,12,4z"></path>
+                <path d="M12,24c-0.6,0-1-0.4-1-1v-2c0-0.6,0.4-1,1-1s1,0.4,1,1v2C13,23.6,12.6,24,12,24z"></path>
+                <path d="M5.6,6.6c-0.3,0-0.5-0.1-0.7-0.3L3.5,4.9c-0.4-0.4-0.4-1,0-1.4s1-0.4,1.4,0l1.4,1.4c0.4,0.4,0.4,1,0,1.4C6.2,6.5,5.9,6.6,5.6,6.6z"></path>
+                <path d="M19.8,20.8c-0.3,0-0.5-0.1-0.7-0.3l-1.4-1.4c-0.4-0.4-0.4-1,0-1.4s1-0.4,1.4,0l1.4,1.4c0.4,0.4,0.4,1,0,1.4C20.3,20.7,20,20.8,19.8,20.8z"></path>
+                <path d="M3,13H1c-0.6,0-1-0.4-1-1s0.4-1,1-1h2c0.6,0,1,0.4,1,1S3.6,13,3,13z"></path>
+                <path d="M23,13h-2c-0.6,0-1-0.4-1-1s0.4-1,1-1h2c0.6,0,1,0.4,1,1S23.6,13,23,13z"></path>
+                <path d="M4.2,20.8c-0.3,0-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4l1.4-1.4c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1.4,1.4C4.7,20.7,4.5,20.8,4.2,20.8z"></path>
+                <path d="M18.4,6.6c-0.3,0-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4l1.4-1.4c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1.4,1.4C18.9,6.5,18.6,6.6,18.4,6.6z"></path>
+              </svg>
+              <svg class="moon" fill="#ffffffde" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12.1,22c-0.3,0-0.6,0-0.9,0c-5.5-0.5-9.5-5.4-9-10.9c0.4-4.8,4.2-8.6,9-9c0.4,0,0.8,0.2,1,0.5c0.2,0.3,0.2,0.8-0.1,1.1c-2,2.7-1.4,6.4,1.3,8.4c2.1,1.6,5,1.6,7.1,0c0.3-0.2,0.7-0.3,1.1-0.1c0.3,0.2,0.5,0.6,0.5,1c-0.2,2.7-1.5,5.1-3.6,6.8C16.6,21.2,14.4,22,12.1,22zM9.3,4.4c-2.9,1-5,3.6-5.2,6.8c-0.4,4.4,2.8,8.3,7.2,8.7c2.1,0.2,4.2-0.4,5.8-1.8c1.1-0.9,1.9-2.1,2.4-3.4c-2.5,0.9-5.3,0.5-7.5-1.1C9.2,11.4,8.1,7.7,9.3,4.4z"></path>
+              </svg>
+            </div>
+          </button>
+        </div>
+        <ul class="navbar--social-links">
+          <li><a href="#"><svg class="navbar--social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></a></li>
+          <li><a href="#"><svg class="navbar--social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a></li>
+          <li><a href="#"><svg class="navbar--social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.222 0c1.406 0 2.54 1.137 2.607 2.475V24l-2.677-2.273-1.47-1.338-1.604-1.398.67 2.205H3.71c-1.402 0-2.54-1.065-2.54-2.476V2.48C1.17 1.142 2.31.003 3.715.003h16.5L20.222 0zm-6.118 5.683h-.03l-.202.2c2.073.6 3.076 1.537 3.076 1.537-1.336-.668-2.54-1.002-3.744-1.137-.87-.135-1.74-.064-2.475 0h-.2c-.47 0-1.47.2-2.81.735-.467.203-.735.336-.735.336s1.002-1.002 3.21-1.537l-.135-.135s-1.672-.064-3.477 1.27c0 0-1.805 3.144-1.805 7.02 0 0 1 1.74 3.743 1.806 0 0 .4-.533.805-1.002-1.54-.468-2.14-1.404-2.14-1.404s.134.066.335.2h.06c.03 0 .044.015.06.03v.006c.016.016.03.03.06.03.33.136.66.27.93.4.466.202 1.065.403 1.8.536.93.135 1.996.2 3.21 0 .6-.135 1.2-.267 1.8-.535.39-.2.87-.4 1.397-.737 0 0-.6.936-2.205 1.404.33.466.795 1 .795 1 2.744-.06 3.81-1.8 3.87-1.726 0-3.87-1.815-7.02-1.815-7.02-1.635-1.214-3.165-1.26-3.435-1.26l.056-.02zm.168 4.413c.703 0 1.27.6 1.27 1.335 0 .74-.57 1.34-1.27 1.34-.7 0-1.27-.6-1.27-1.334.002-.74.573-1.338 1.27-1.338zm-4.543 0c.7 0 1.266.6 1.266 1.335 0 .74-.57 1.34-1.27 1.34-.7 0-1.27-.6-1.27-1.334 0-.74.57-1.338 1.27-1.338z"></path></svg></a></li>
+        </ul>
+        </div>
+            <button class="navbar--extra-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="2"></circle>
+                <circle cx="19" cy="12" r="2"></circle>
+                <circle cx="5" cy="12" r="2"></circle>
+              </svg>
+            </button>
+        </div>
+      </div>
+    </nav>
+    <div class="navbar--btn">
+      <svg class="navbar--btn-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+        <path d="M114.29,200c0-15.78,12.79-28.57,28.57-28.57h542.86c15.78,0,28.57,12.79,28.57,28.57s-12.79,28.57-28.57,28.57H142.86c-15.78,0-28.57-12.79-28.57-28.57Z"/>
+        <path d="M342.86,400c0-15.78,12.79-28.57,28.57-28.57h314.29c15.78,0,28.57,12.8,28.57,28.58s-12.79,28.57-28.57,28.57h-314.29c-15.78,0-28.57-12.8-28.57-28.58Z"/>
+        <path d="M216.65,571.42c-15.27,0-27.65,12.79-27.65,28.57s12.38,28.57,27.65,28.57h469.99c15.27,0,27.65-12.79,27.65-28.57s-12.38-28.57-27.65-28.57H216.65Z"/>
+      </svg>
+      <svg class="navbar--btn-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 24">
+        <path d="M5.47 5.47a.75.75 0 0 1 1.06 0L12 10.94l5.47-5.47a.75.75 0 1 1 1.06 1.06L13.06 12l5.47 5.47a.75.75 0 1 1-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 0 1-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 0 1 0-1.06Z"/>
+      </svg>
+    </div>
+  </header>
+  <main>
+    <section class="container section-hero">
+      <h1 class="hero--title">The Progressive<br>JavaScript Framework</h1>
+      <p class="hero--text">An approachable, performant and versatile framework for building web user interfaces.</p>
+      <div class="hero--btns">
+        <a class="btn hero--btn-why" href="#">Why Vue</a>
+        <a class="btn hero--btn-secondary get-started" href="#">Get Started</a>
+        <a class="btn hero--btn-secondary" href="#">Install</a>
+        <a class="btn hero--btn-secondary get-security" href="#">Get Security Updates for Vue 2</a>
+      </div>
+    </section>
+    <section class="section--special-sponsor">
+      <a class="special-sponsor--text" href="#">Special Sponsor slot is now vacant - Inquire now</a>
+    </section>
+    <section class="container section--features">
+      <div class="features--box">
+        <h2 class="heading-secondary">Approachable</h2>
+        <p class="features--text">Builds on top of standard HTML, CSS and JavaScript with intuitive API and world-class documentation</p>
+      </div>
+      <div class="features--box">
+        <h2 class="heading-secondary">Performant</h2>
+        <p class="features--text">Truly reactive, compiler-optimized rendering system that rarely requires manual optimization.</p>
+      </div>
+      <div class="features--box">
+        <h2 class="heading-secondary">Versatile</h2>
+        <p class="features--text">A rich, incrementally adoptable ecosystem that scales between a library and a full-featured framework.</p>
+      </div>
+    </section>
+    <section class="container section--sponsors">
+        <h2 class="heading-secondary">Platinum sponsors</h2>
+        <div class="sponsors-wrapper">
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/vuemastery.png" alt="Vue Mastery"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/vehikl.png" alt="Vehikl"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/vue_js_amsterdam.png" alt="Vuejs Amsterdam"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/storyblok.png" alt="storyblok"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/chrome_frameworks_fund.png" alt="Chrome"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/herodevs.png" alt="herodevs"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/javascript_certification.png" alt="JavaScript Certification"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/coderabbit.png" alt="CodeRabbit"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/imagekit_io.png" alt="imagekit.io"/></a>
+          <a class="sponsor" href="#"><img class="sponsor--logo" src="images/platinum_sponsors/greptile.png" alt="greptile"/></a>
+          <a class="sponsor" href="#">Become a Sponsor</a>
+        </div>
+      </section>
+      <section class="container section--sponsors">
+        <h2 class="heading-secondary">Gold sponsors</h2>
+        <div class="sponsors-wrapper sponsors-wrapper--gold">
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/tidelift.png" alt="TIDELIFT"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/laravel.png" alt="Laravel"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/ly_corporation.png" alt="LY"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/fen_tre_online_solutions.png" alt="fenetre online solutions"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/localazy.png" alt="Localazy"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/fathom_analytics.png" alt="fathom analytics"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/sentry.png" alt="Sentry"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/certible.png" alt="Certible"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/quickbooks_tool_hub.png" alt="quickbooks toolHub"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/vuejobs.png" alt="VueJobs"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/lambadatest.png" alt="Lambadatest"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/vue_pdf_viewer.png" alt="Vue pdf viewer"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/crisp.png" alt="Crisp"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/goread_io.png" alt="Goread.io"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/poprey.png" alt="Popery"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/fortune_games.png" alt="Fortune Game"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/it_m.png" alt="it'M"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/blastup.png" alt="blastup"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/stormlikes.png" alt="stormlikes"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/leofame.png" alt="leofame"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/twicsy.png" alt="twicsy"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/socialboosting.png" alt="SocialBoosting"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/daman_game.png" alt="Daman Game"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/buzzoid.png" alt="Buzzoid"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/tiranga_game.png" alt="Tiranga game"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/views4you.png" alt="views4you"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/daman_club.png" alt="Daman Game"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/bdg_game.png" alt="BDG Game"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/sikkim_game.png" alt="Sikkim"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/daman_game.png" alt="Daman Game"/></a>
+          <a class="sponsor sponsor--gold" href="#"><img class="sponsor--logo sponsor--logo--gold" src="images/gold_sponsors/guidebook_betwinner.png" alt="Bet Winner"/></a>
+          <a class="sponsor sponsor--gold" href="#">Become a Sponsor</a>
+        </div>
+    </section>
+  </main>
+  <footer>
+    <section class="sitemap">
+      <nav class="container footer--cols">
+        <section class="footer--col">
+          <h4 class="footer--col--title">Docs</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link" href="#">Guide</a></li>
+            <li><a class="footer--link" href="#">Tutorial</a></li>
+            <li><a class="footer--link" href="#">Examples</a></li>
+            <li><a class="footer--link" href="#">Quick Start</a></li>
+            <li><a class="footer--link" href="#">Glossary</a></li>
+            <li><a class="footer--link" href="#">Error Reference</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Vue 2 Docs</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Migration from Vue</a></li>
+          </ul>
+        </section>
+        <section class="footer--col">
+          <h4 class="footer--col--title">About</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link" href="#">FAQ</a></li>
+            <li><a class="footer--link" href="#">Team</a></li>
+            <li><a class="footer--link" href="#">Releases</a></li>
+            <li><a class="footer--link" href="#">Community Guide</a></li>
+            <li><a class="footer--link" href="#">Code of Conduct</a></li>
+            <li><a class="footer--link" href="#">Privacy Policy</a></li>
+            <li><a class="footer--link ne-arrow" href="#">The Documentary</a></li>
+          </ul>
+        </section>
+        <section class="footer--col">
+          <h4 class="footer--col--title">Resources</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link" href="#">Partners</a></li>
+            <li><a class="footer--link" href="#">Themes</a></li>
+            <li><a class="footer--link ne-arrow" href="#">UI Components</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Plugins Collection</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Certification</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Jobs</a></li>
+            <li><a class="footer--link ne-arrow" href="#">T-Shirt Shop</a></li>
+          </ul>
+        </section>
+        <section class="footer--col">
+          <h4 class="footer--col--title">Official Libraries</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link ne-arrow" href="#">Vue Router</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Pinia</a></li>
+            <li><a class="footer--link" href="#">Tooling Guide</a></li>
+          </ul>
+        </section>
+        <section class="footer--col">
+          <h4 class="footer--col--title">Video Courses</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link ne-arrow" href="#">Vue Mastery</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Vue School</a></li>
+          </ul>
+        </section>
+        <section class="footer--col">
+          <h4 class="footer--col--title">Help</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link ne-arrow" href="#">Discord Chat</a></li>
+            <li><a class="footer--link ne-arrow" href="#">GitHub Discussions</a></li>
+            <li><a class="footer--link ne-arrow" href="#">DEV Community</a></li>
+          </ul>
+        </section>
+        <section  class="footer--col">
+          <h4 class="footer--col--title">News</h4>
+          <ul class="footer--col--list">
+            <li><a class="footer--link ne-arrow" href="#">Blog</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Twitter</a></li>
+            <li><a class="footer--link ne-arrow" href="#">Events</a></li>
+            <li><a class="footer--link" href="#">Newsletters</a></li>
+          </ul>
+        </section>
+      </nav>
+    </section>
+    <section class="section--license">
+      <p>Released under the <a href="#">MIT License</a>, belongs to its owner (Evan You)</p>
+      <p>&copy; 2025 &dash; Homepage redesigned for educational purposes. Original rights retained</p>
+    </section>
+  </footer>
+</body>
+</html>
